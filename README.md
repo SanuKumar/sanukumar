@@ -20,7 +20,7 @@
 
 # 🧠 About Me
 
-I'm a software engineer with around **10 years of experience** building production-grade web applications and AI-powered products.
+I'm a software engineer with **9+ years of experience** building production-grade web applications and AI-powered products.
 
 Today my work centers on designing intelligent systems that combine **LLMs**, **AI agents**, **Model Context Protocol (MCP)**, **Retrieval-Augmented Generation (RAG)**, and **cloud-native architectures** to solve real business problems, with a strong emphasis on reliability, evaluation, and cost-aware production deployment.
 
@@ -117,17 +117,21 @@ Tool calling, autonomous planning, memory, reflection, and multi-agent communica
 # 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SanuKumar&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanuKumar&layout=compact&theme=github_dark&hide_border=true"/>
+  <img src="https://img.shields.io/github/followers/SanuKumar?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/github/stars/SanuKumar?style=for-the-badge&logo=github"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SanuKumar&theme=github-dark-blue&hide_border=true"/>
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=SanuKumar&theme=github-dark-blue&hide_border=true"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SanuKumar&theme=github-dark"/>
-</p>
+<!--
+The public github-readme-stats.vercel.app cards (stats, top languages) and the
+activity graph are frequently rate-limited and show as broken images, so they were removed.
+For reliable cards, generate them with a GitHub Actions workflow (or self-host) and
+commit the SVGs to this repo, then reference them as ./stats.svg etc.
+-->
+
 
 ---
 
